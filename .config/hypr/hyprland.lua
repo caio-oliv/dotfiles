@@ -69,9 +69,9 @@ hl.config({
   input = {
     -- 1. BR ABNT2
     -- 2. US International
-    kb_layout = "br,us",
-    kb_model = "abnt2,",
-    kb_variant = ",intl",
+    kb_layout = "us,br",
+    kb_model = ",abnt2",
+    kb_variant = "intl,",
     kb_options = "grp:alt_space_toggle", -- Alt + Space
 
     touchpad = {

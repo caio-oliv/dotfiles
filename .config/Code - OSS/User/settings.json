@@ -1,91 +1,92 @@
 {
-    "workbench.iconTheme": "material-icon-theme",
-    "workbench.colorTheme": "One Dark Pro Darker",
-    "workbench.editor.empty.hint": "hidden",
-    "workbench.startupEditor": "none",
-    "workbench.secondarySideBar.defaultVisibility": "hidden",
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    "explorer.compactFolders": false,
-    "explorer.confirmPasteNative": false,
-    "chat.agent.enabled": false,
-    "editor.fontFamily": "Iosevka, 'monospace', monospace",
-    "editor.fontLigatures": true,
-    "editor.formatOnSave": true,
-    "editor.indentSize": 2,
-    "editor.insertSpaces": false,
-    "editor.tabSize": 2,
-    "editor.minimap.enabled": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.startupEditor": "none",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.compactFolders": false,
+  "explorer.confirmPasteNative": false,
+  "chat.agent.enabled": false,
+  "editor.fontFamily": "Iosevka, 'monospace', monospace",
+  "editor.fontLigatures": true,
+  "editor.formatOnSave": true,
+  "editor.indentSize": 2,
+  "editor.insertSpaces": false,
+  "editor.tabSize": 2,
+  "editor.minimap.enabled": true,
+  "keyboard.dispatch": "keyCode",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "git.openRepositoryInParentFolders": "always",
+  "extensions.ignoreRecommendations": true,
+  "update.mode": "none",
+  "update.showReleaseNotes": false,
+  "html.format.indentInnerHtml": false,
+  "html.format.wrapLineLength": 100,
+  "[markdown]": {
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "editor.unicodeHighlight.invisibleCharacters": false,
     "diffEditor.ignoreTrimWhitespace": false,
-    "git.openRepositoryInParentFolders": "always",
-    "extensions.ignoreRecommendations": true,
-    "update.mode": "none",
-    "update.showReleaseNotes": false,
-    "html.format.indentInnerHtml": false,
-    "html.format.wrapLineLength": 100,
-    "[markdown]": {
-        "editor.unicodeHighlight.ambiguousCharacters": false,
-        "editor.unicodeHighlight.invisibleCharacters": false,
-        "diffEditor.ignoreTrimWhitespace": false,
-        "editor.wordWrap": "on"
+    "editor.wordWrap": "on"
+  },
+  "[html]": {
+    "editor.tabSize": 2,
+    "editor.indentSize": "tabSize"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+    "editor.quickSuggestions": {
+      "strings": true
     },
-    "[html]": {
-        "editor.tabSize": 2,
-        "editor.indentSize": "tabSize"
-    },
-    "[typescript]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint"
-    },
-    "[typescriptreact]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint"
-    },
-    "[javascript]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint"
-    },
-    "[javascriptreact]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint"
-    },
-    "[json]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-        "editor.quickSuggestions": {
-            "strings": true
-        },
-        "editor.suggest.insertMode": "replace"
-    },
-    "[css]": {
-        "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-        "editor.suggest.insertMode": "replace"
-    },
-    "[csharp]": {
-        "editor.tabSize": 4,
-        "editor.indentSize": "tabSize",
-        "editor.insertSpaces": true,
-        "editor.maxTokenizationLineLength": 2500
-    },
-    "[rust]": {
-        "editor.tabSize": 4,
-        "editor.indentSize": "tabSize",
-        "editor.insertSpaces": true
-    },
-    "js/ts.updateImportsOnFileMove.enabled": "always",
-    "eslint.enable": true,
-    "eslint.format.enable": true,
-    "rust-analyzer.files.watcher": "server",
-    "rust-analyzer.files.exclude": [
-        "**/.git/**",
-        "**/target/**",
-        "**/node_modules/**",
-        "**/dist/**",
-        "**/out/**"
-    ],
-    "rust-analyzer.cargo.targetDir": "target/lsp",
-    "rust-analyzer.cargo.allTargets": true,
-    "rust-analyzer.check.allTargets": true,
-    "rust-analyzer.check.command": "clippy",
-    "rust-analyzer.cargo.features": "all",
-    "rust-analyzer.inlayHints.parameterHints.enable": false,
-    "python.analysis.typeCheckingMode": "strict",
-    "todohighlight.keywords": [
-        "TODO:",
-    ]
+    "editor.suggest.insertMode": "replace"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+    "editor.suggest.insertMode": "replace"
+  },
+  "[csharp]": {
+    "editor.tabSize": 4,
+    "editor.indentSize": "tabSize",
+    "editor.insertSpaces": true,
+    "editor.maxTokenizationLineLength": 2500
+  },
+  "[rust]": {
+    "editor.tabSize": 4,
+    "editor.indentSize": "tabSize",
+    "editor.insertSpaces": true
+  },
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "eslint.enable": true,
+  "eslint.format.enable": true,
+  "rust-analyzer.files.watcher": "server",
+  "rust-analyzer.files.exclude": [
+    "**/.git/**",
+    "**/target/**",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/out/**"
+  ],
+  "rust-analyzer.cargo.targetDir": "target/lsp",
+  "rust-analyzer.cargo.allTargets": true,
+  "rust-analyzer.check.allTargets": true,
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.cargo.features": "all",
+  "rust-analyzer.inlayHints.parameterHints.enable": false,
+  "python.analysis.typeCheckingMode": "strict",
+  "todohighlight.keywords": [
+    "TODO:"
+  ]
 }

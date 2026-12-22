@@ -1,22 +1,19 @@
 {
-  "model": "haiku",
+  "theme": "dark",
+  "timeFormat": "24-hour",
+  "model": "sonnet",
+  "effortLevel": "medium",
+  "maxEffortLevel": "xhigh",
+  "editorMode": "normal",
   "modelSettings": {
     "claude-sonnet-5": {
       "effortLevel": "medium"
     },
-    "claude-haiku-4-5": {
-      "effortLevel": "high"
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
     }
   },
-  "timeFormat": "24-hour",
-  "theme": "dark",
-  "alwaysThinkingEnabled": false,
-  "enabledPlugins": {
-    "typescript-lsp@claude-plugins-official": true,
-    "rust-analyzer-lsp@claude-plugins-official": true
-  },
   "permissions": {
-    "defaultMode": "acceptEdits",
     "allow": [
       "Bash(ls *)",
       "Bash(mkdir *)",
@@ -45,6 +42,7 @@
       "Bash(git log *)",
       "Bash(git diff *)",
       "Bash(git show *)",
+      "Bash(git ls-files *)",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:*.github.com)",
       "WebFetch(domain:*.docker.com)",
@@ -55,12 +53,6 @@
       "WebFetch(domain:npmjs.com)",
       "WebFetch(domain:developer.mozilla.org)",
       "WebFetch(domain:docs.aws.amazon.com)"
-    ],
-    "ask": [
-      "Bash(rm *)",
-      "Bash(git *)",
-      "Bash(curl *)",
-      "Bash(node *)"
     ],
     "deny": [
       "Read(~/.ssh/**)",
@@ -73,6 +65,24 @@
       "Read(~/.zshrc)",
       "Bash(sudo *)",
       "Bash(git push *)"
-    ]
-  }
+    ],
+    "ask": [
+      "Bash(rm *)",
+      "Bash(git commit *)",
+      "Bash(curl *)",
+      "Bash(node *)"
+    ],
+    "defaultMode": "auto"
+  },
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true,
+    "rust-analyzer-lsp@claude-plugins-official": true
+  },
+  "allowedMcpServers": [
+    {
+      "serverCommand": [
+        "playwright-mcp"
+      ]
+    }
+  ]
 }

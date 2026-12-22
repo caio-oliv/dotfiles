@@ -1,0 +1,5 @@
+[lint.rules]
+tables-out-of-order = "off"
+
+[schema.format.rules]
+table-keys-order.enabled = false
