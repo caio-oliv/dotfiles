@@ -22,9 +22,6 @@ code
 containerd
 dmidecode
 dnsmasq
-docker
-docker-buildx
-docker-compose
 dosfstools
 efibootmgr
 exfatprogs
@@ -44,6 +41,7 @@ gcc
 gdb
 gettext
 git
+gnome-calculator
 go
 grep
 grim
@@ -54,6 +52,8 @@ gzip
 helix
 hyprland
 hyprland-guiutils
+hyprpaper
+hyprpolkitagent
 imagemagick
 inetutils
 jq
@@ -86,11 +86,15 @@ noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
 obs-studio
+ollama
+ollama-rocm
 open-vm-tools
 openbsd-netcat
+opencode
 openssh
 pacman
 patch
+perf
 pgcli
 pipewire
 pipewire-alsa
@@ -122,10 +126,10 @@ qemu-system-x86
 qemu-tools
 qemu-user
 qemu-user-static
-qrencode
 qt5-wayland
 qt6-wayland
 ripgrep
+rocm-hip-sdk
 rsync
 rtkit
 rustup
@@ -135,8 +139,8 @@ slurp
 smartmontools
 sshfs
 starship
+strace
 sudo
-swaybg
 swtpm
 sysstat
 terminus-font
@@ -152,8 +156,10 @@ usbutils
 valgrind
 virt-manager
 vlc
+vlc-plugin-bluray
 vlc-plugin-ffmpeg
 vlc-plugin-gstreamer
+vlc-plugin-jack
 vlc-plugin-matroska
 vlc-plugin-sdl
 vlc-plugin-x264
@@ -165,6 +171,7 @@ vulkan-validation-layers
 wasm-tools
 wasmtime
 waybar
+waydroid
 wget
 which
 wild

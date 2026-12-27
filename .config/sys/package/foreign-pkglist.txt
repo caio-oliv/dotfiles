@@ -1,7 +1,5 @@
-android-sdk-cmdline-tools-latest
 asdf-vm
-asdf-vm-debug
 brave-bin
-docker-rootless-extras
 tofi
-tofi-debug
+ttf-ms-fonts
+ttf-vista-fonts
