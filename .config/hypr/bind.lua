@@ -2,7 +2,7 @@
 -- https://wiki.hypr.land/Configuring/Basics/Binds/
 
 local prog_terminal = "alacritty"
-local prog_file_manager = "nautilus"
+local prog_file_manager = "dolphin"
 local prog_app_launcher = "hyprctl dispatch \"hl.dsp.exec_cmd(\\\"$(tofi-run)\\\")\""
 local prog_notification_system = "mako"
 local prog_status_bar = "waybar"

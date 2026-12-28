@@ -22,6 +22,7 @@ code
 containerd
 dmidecode
 dnsmasq
+dolphin
 dosfstools
 efibootmgr
 exfatprogs
@@ -41,7 +42,6 @@ gcc
 gdb
 gettext
 git
-gnome-calculator
 go
 grep
 grim
@@ -59,6 +59,7 @@ inetutils
 jq
 just
 just-lsp
+kalk
 krita
 lact
 libheif
@@ -78,7 +79,6 @@ man-db
 maven
 mesa-utils
 nasm
-nautilus
 neovim
 networkmanager
 noto-fonts

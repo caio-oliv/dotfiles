@@ -20,8 +20,8 @@ autoload -U select-word-style
 select-word-style bash
 
 
-# start sway after shell login
-if [ -z $WAYLAND_DISPLAY ] && [ "$(tty)" = "/dev/tty1" ]; then
+# start hyprland after shell login
+if [ "$(hostname)" = "main-arch" ] && [ -z $WAYLAND_DISPLAY ] && [ "$(tty)" = "/dev/tty1" ]; then
   exec start-hyprland > $HYPRLAND_START_LOG;
 fi
 
