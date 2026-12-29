@@ -1,0 +1,3 @@
+ollama
+ollama-rocm
+rocm-hip-sdk

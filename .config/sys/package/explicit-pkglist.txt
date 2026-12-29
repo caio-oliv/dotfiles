@@ -17,12 +17,11 @@ btop
 cantarell-fonts
 clang
 cmake
-cmatrix
 code
 containerd
+cosmic-files
 dmidecode
 dnsmasq
-dolphin
 dosfstools
 efibootmgr
 exfatprogs
@@ -42,7 +41,6 @@ gcc
 gdb
 gettext
 git
-go
 grep
 grim
 groff
@@ -59,8 +57,6 @@ inetutils
 jq
 just
 just-lsp
-kalk
-krita
 lact
 libheif
 libpulse
@@ -76,18 +72,14 @@ m4
 make
 mako
 man-db
-maven
 mesa-utils
 nasm
-neovim
 networkmanager
 noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
 obs-studio
-ollama
-ollama-rocm
 open-vm-tools
 openbsd-netcat
 opencode
@@ -129,7 +121,6 @@ qemu-user-static
 qt5-wayland
 qt6-wayland
 ripgrep
-rocm-hip-sdk
 rsync
 rtkit
 rustup
